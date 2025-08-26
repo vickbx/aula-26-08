@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Objetos com JS</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+    <div class="container-fluid my-2">
+        <h1 class="display-5 py-5 px-2 bg-success text-light rounded-2">Produtos em estoque</h1>
+
+
+        <!--------------------------------------------------------------------->
+
+
+        <div class="row">
+
+            <!-- campo de busca -->
+            <div class="col-md-8 my-3 d-flex align-items-center">
+                <label for="txtBuscar" class="form-label me-3">Buscar:</label>
+                <input type="text" id="txtBuscar" class="form-control me-3" placeholder="Digite o produto desejado..."
+                    required>
+                <button class="btn btn-success ms-2" id="btnBuscar">Buscar</button>
+            </div>
+
+
+            <!-- campo de filtro -->
+            <div class="col md-4 my-3">
+                <select name="filtroCategoria" id="filtroCategoria" class="form-select">
+                    <option value="todos">Todos</option>
+                </select>
+            </div>
+
+            <!-- grid de produtos JS -->
+            <main class="my-3 p-3 row" id="gridProdutos"></main>
+
+
+
+
+        </div>
+    </div>
+
+    <script type="module" src="./js/montarFront.js"></script>
+</body>
+
+</html>
